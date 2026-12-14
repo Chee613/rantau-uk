@@ -1,0 +1,479 @@
+{
+  "_notice": "FICTIONAL ORGANISATION for the WEB '26 hackathon. Rantau UK, its people, history, figures, venues and contact details are invented. Do not present them as real. Your site must show a visible 'Demo content — fictional organisation' label.",
+  "_version": "2.1 — 26 Nov 2026",
+  "_required_sections": [
+    "about",
+    "history",
+    "vision_mission",
+    "committee",
+    "flagship_event"
+  ],
+  "_rules": {
+    "language": "The website should be in English. Malay words that are part of the content (e.g. kampung, gotong-royong, Jalan Makan) can stay as they are. A language toggle is not required.",
+    "buttons_and_forms": "No backend is needed. Buttons such as 'Get tickets', 'Join', 'Volunteer' and 'Apply for a stall' may scroll to a section, open a mock form or show a success message. Do not collect or store real personal data.",
+    "links": "Use '#' for all social media links. Do not link to real accounts, real ticketing sites or real organisations.",
+    "maps": "Riverside Fields is fictional. Do not embed a map of a real location; use an illustration or placeholder instead.",
+    "images": "image_prompts and avatar_prompts are suggestions only. Create your own images, use AI-generated images or royalty-free stock.",
+    "branding": "Design your own Rantau UK logo. Do not use the real BPN UK name or logo, official crests or the Jata Negara.",
+    "demo_label": "The site must show a visible 'Demo content — fictional organisation' label.",
+    "timezone": "All dates and times are UK time (Europe/London)."
+  },
+  "about": {
+    "_section": "1. What is Rantau UK — REQUIRED",
+    "name": "Rantau UK",
+    "full_name": "Malaysian Diaspora Network UK",
+    "founded": 1998,
+    "based_in": "London, with chapters across the UK",
+    "tagline": "Far from home, close at heart.",
+    "name_meaning": "To 'merantau' is to leave home to find your way in the world. 'Anak rantau' are the people who do it — and in the UK, there are tens of thousands of us.",
+    "summary": "Rantau UK is a volunteer-run network that connects Malaysians living in Britain: students, families, professionals and the 42 community associations they belong to.",
+    "description": "We started as six students sharing news by email. Today we link campus societies and regional associations from Aberdeen to Plymouth, run a welfare helpline, match new arrivals with buddies, and throw the biggest Malaysian festival in Europe every summer. Everything we do is run by volunteers, and everyone with a connection to Malaysia is welcome.",
+    "key_facts": [
+      {
+        "value": "1998",
+        "label": "founded in London"
+      },
+      {
+        "value": "42",
+        "label": "affiliated associations"
+      },
+      {
+        "value": "7",
+        "label": "regional chapters"
+      },
+      {
+        "value": "5,800+",
+        "label": "registered members"
+      },
+      {
+        "value": "100%",
+        "label": "volunteer-run"
+      }
+    ],
+    "chapters": [
+      "London & South East",
+      "Midlands",
+      "North West",
+      "Yorkshire & North East",
+      "Scotland",
+      "Wales",
+      "South West"
+    ],
+    "hero_cta_primary": {
+      "label": "Get Festival Rantau tickets",
+      "href": "#festival"
+    },
+    "hero_cta_secondary": {
+      "label": "Join Rantau UK — it's free",
+      "href": "#join"
+    },
+    "full_name_malay": "Rangkaian Anak Rantau Malaysia UK"
+  },
+  "history": {
+    "_section": "2. History — REQUIRED",
+    "intro": "From a mailing list to a nationwide network, in 28 years.",
+    "milestones": [
+      {
+        "year": 1998,
+        "title": "A kitchen table in Bloomsbury",
+        "body": "Six Malaysian postgraduate students start a mailing list to share news about Hari Raya prayers, cheap flights home and spare rooms. One of them suggests the name 'Rantau'.",
+        "image_prompt": "late-1990s student kitchen, desktop computer, mugs of teh tarik, warm nostalgic film photo"
+      },
+      {
+        "year": 2001,
+        "title": "The first Festival Rantau",
+        "body": "300 people squeeze into a borrowed church hall in north London for nasi lemak, a karaoke machine and a homemade wau display.",
+        "image_prompt": "small community hall gathering, early-2000s photo, paper decorations, people eating"
+      },
+      {
+        "year": 2006,
+        "title": "From London to the whole UK",
+        "body": "Associations in Manchester, Birmingham and Glasgow join. Rantau becomes a network of associations rather than a single club.",
+        "image_prompt": "map of the UK with connecting lines between cities, simple illustration"
+      },
+      {
+        "year": 2012,
+        "title": "The welfare desk opens",
+        "body": "After helping a student through a family emergency, volunteers set up a helpline and a small hardship fund. Both are still running today.",
+        "image_prompt": "volunteer on a phone call at a desk, calm and caring"
+      },
+      {
+        "year": 2017,
+        "title": "Arrival Buddy scheme",
+        "body": "Every new Malaysian student who signs up is paired with someone who has already been through their first British winter.",
+        "image_prompt": "two students meeting at a train station with a suitcase, autumn"
+      },
+      {
+        "year": 2020,
+        "title": "Rantau@Home",
+        "body": "With the festival cancelled by the pandemic, the team moves everything online. 9,000 people watch the virtual Malam Rantau from their living rooms.",
+        "image_prompt": "video call grid of people celebrating with food, cosy"
+      },
+      {
+        "year": 2023,
+        "title": "25 years and a bigger field",
+        "body": "For its 25th anniversary Festival Rantau moves outdoors to Riverside Fields and welcomes 6,000 visitors.",
+        "image_prompt": "outdoor festival in a London park, food tents, summer evening, string lights"
+      },
+      {
+        "year": 2026,
+        "title": "42 associations and counting",
+        "body": "Rantau UK now links 42 associations in 7 regional chapters, and is building a new website to welcome the next generation of anak rantau.",
+        "image_prompt": "diverse group of Malaysians in the UK smiling together, modern, bright"
+      }
+    ]
+  },
+  "vision_mission": {
+    "_section": "3. Vision & mission — REQUIRED",
+    "vision": "A Britain where every Malaysian feels at home, and every home has a little Malaysia in it.",
+    "mission": "To connect, support and celebrate Malaysians across the UK, so no one has to find their way alone.",
+    "commitments": [
+      {
+        "title": "Connect",
+        "body": "Link every campus society and regional association into one network.",
+        "icon_hint": "link / network"
+      },
+      {
+        "title": "Support",
+        "body": "Make sure no Malaysian in the UK faces a crisis alone.",
+        "icon_hint": "heart / hand"
+      },
+      {
+        "title": "Celebrate",
+        "body": "Keep every festival, language and tradition of Malaysia alive here.",
+        "icon_hint": "wau kite / lantern"
+      },
+      {
+        "title": "Give back",
+        "body": "Help members build careers and contribute in the UK and back home.",
+        "icon_hint": "seedling / arrow up"
+      }
+    ],
+    "values": [
+      {
+        "name": "Muhibbah",
+        "meaning": "Goodwill across every race, faith and state."
+      },
+      {
+        "name": "Gotong-royong",
+        "meaning": "We get things done together, as volunteers."
+      },
+      {
+        "name": "Hormat",
+        "meaning": "Respect for each other and for our host country."
+      }
+    ]
+  },
+  "committee": {
+    "_section": "4. Committee — REQUIRED",
+    "term": "2025–2027",
+    "intro": "Elected by member associations at the 2025 AGM. Every role is unpaid.",
+    "members": [
+      {
+        "name": "Haris Iskandar",
+        "role": "President",
+        "hometown": "Kuala Lumpur",
+        "uk_base": "London",
+        "bio": "Civil engineer, in the UK since 2009. Joined as an Arrival Buddy and never left.",
+        "quote": "Every one of us was new here once.",
+        "avatar_prompt": "friendly professional portrait, Malaysian man in his 40s, neutral background"
+      },
+      {
+        "name": "Tan Mei Ling",
+        "role": "Vice President",
+        "hometown": "Ipoh",
+        "uk_base": "Birmingham",
+        "bio": "Pharmacist and mother of two. Built the Midlands family programme from scratch.",
+        "quote": "Our kids should grow up knowing where their kuih comes from.",
+        "avatar_prompt": "friendly professional portrait, Malaysian Chinese woman in her 40s, neutral background"
+      },
+      {
+        "name": "Kavitha Ramasamy",
+        "role": "Secretary-General",
+        "hometown": "Klang",
+        "uk_base": "Manchester",
+        "bio": "Solicitor who keeps 42 associations talking to each other.",
+        "quote": "A network is only as strong as its group chat.",
+        "avatar_prompt": "friendly professional portrait, Malaysian Indian woman in her 30s, neutral background"
+      },
+      {
+        "name": "Adam Zulkifli",
+        "role": "Treasurer",
+        "hometown": "Kota Bharu",
+        "uk_base": "Glasgow",
+        "bio": "Accountant and the man behind Scotland's community iftars.",
+        "quote": "Every pound we raise goes back to the community.",
+        "avatar_prompt": "friendly professional portrait, Malaysian man in his 30s, neutral background"
+      },
+      {
+        "name": "Siti Hajar Kamal",
+        "role": "Students & Youth Director",
+        "hometown": "Johor Bahru",
+        "uk_base": "Leeds",
+        "bio": "PhD researcher who now runs the Arrival Buddy scheme she once signed up to.",
+        "quote": "Your first winter is easier with a friend.",
+        "avatar_prompt": "friendly portrait, young Malaysian woman wearing a tudung, neutral background"
+      },
+      {
+        "name": "Daniel Wong Jun Hao",
+        "role": "Welfare Director",
+        "hometown": "Penang",
+        "uk_base": "Cardiff",
+        "bio": "NHS nurse who organises the volunteer helpline rota.",
+        "quote": "Nobody should have to call home at 3am because they had no one here.",
+        "avatar_prompt": "friendly portrait, Malaysian Chinese man in his 30s, neutral background"
+      },
+      {
+        "name": "Arvin Raj Selvam",
+        "role": "Festival Director",
+        "hometown": "Melaka",
+        "uk_base": "London",
+        "bio": "Event producer who has run Festival Rantau since 2021.",
+        "quote": "If you can smell the satay from the station, we've done our job.",
+        "avatar_prompt": "friendly portrait, Malaysian Indian man in his 30s, neutral background"
+      },
+      {
+        "name": "Jessica Anak Linggi",
+        "role": "Partnerships & Comms Director",
+        "hometown": "Kuching",
+        "uk_base": "Bristol",
+        "bio": "Marketing manager from Sarawak who makes sure East Malaysia is always on the stage.",
+        "quote": "Malaysia doesn't stop at the South China Sea.",
+        "avatar_prompt": "friendly portrait, East Malaysian woman in her 30s, neutral background"
+      }
+    ]
+  },
+  "flagship_event": {
+    "_section": "5. Flagship event — REQUIRED",
+    "name": "Festival Rantau 2027",
+    "edition": "27th edition",
+    "tagline": "A taste of all 13 states, in one London field.",
+    "dates": {
+      "start": "2027-06-12",
+      "end": "2027-06-13",
+      "display": "Sat 12 – Sun 13 June 2027",
+      "timezone": "Europe/London"
+    },
+    "hours": "11:00–21:00 both days",
+    "venue": "Riverside Fields, London (fictional venue)",
+    "description": "Festival Rantau is the biggest Malaysian festival in Europe. For two days a London field turns into a kampung: a street of food stalls from every state, performers flown in from home, a kids' zone, careers talks and a pasar malam that runs until the lights go down. Everyone is welcome, Malaysian or not.",
+    "last_year": [
+      {
+        "value": "7,400",
+        "label": "visitors in 2026"
+      },
+      {
+        "value": "58",
+        "label": "food & craft stalls"
+      },
+      {
+        "value": "31",
+        "label": "performances"
+      },
+      {
+        "value": "120",
+        "label": "volunteers"
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Jalan Makan",
+        "body": "60 stalls planned for 2027: nasi kandar, laksa Sarawak, satay Kajang, cendol and more.",
+        "icon_hint": "bowl / chopsticks"
+      },
+      {
+        "title": "Pentas Utama — Main Stage",
+        "body": "Dikir barat, sape music, Chinese orchestra, bharatanatyam and Malaysian bands.",
+        "icon_hint": "microphone / stage"
+      },
+      {
+        "title": "Kampung Kids",
+        "body": "Wau-making, congkak and batik painting for under-12s.",
+        "icon_hint": "kite"
+      },
+      {
+        "title": "Rantau Talks",
+        "body": "Careers, homecoming and founder stories in the talks tent.",
+        "icon_hint": "speech bubble"
+      },
+      {
+        "title": "Pasar Malam",
+        "body": "From 18:00 the stalls light up for a night market under string lights.",
+        "icon_hint": "lantern / moon"
+      }
+    ],
+    "programme": [
+      {
+        "day": "Saturday 12 June",
+        "items": [
+          {
+            "time": "11:00",
+            "title": "Gates open and Jalan Makan starts serving"
+          },
+          {
+            "time": "12:00",
+            "title": "Opening ceremony with kompang and silat"
+          },
+          {
+            "time": "14:00",
+            "title": "Rantau Talks: building a career between two countries"
+          },
+          {
+            "time": "16:00",
+            "title": "Sape and dance from Sarawak and Sabah"
+          },
+          {
+            "time": "18:00",
+            "title": "Pasar Malam opens"
+          },
+          {
+            "time": "20:00",
+            "title": "Headline concert"
+          }
+        ]
+      },
+      {
+        "day": "Sunday 13 June",
+        "items": [
+          {
+            "time": "11:00",
+            "title": "Gates open — family morning"
+          },
+          {
+            "time": "12:30",
+            "title": "Kampung Kids wau competition"
+          },
+          {
+            "time": "14:00",
+            "title": "Masak-masak: live cooking battle between chapters"
+          },
+          {
+            "time": "16:00",
+            "title": "Chinese orchestra and bharatanatyam"
+          },
+          {
+            "time": "19:30",
+            "title": "Closing lantern walk"
+          }
+        ]
+      }
+    ],
+    "tickets": [
+      {
+        "type": "Early bird (until 31 Mar 2027)",
+        "price": "£8"
+      },
+      {
+        "type": "Standard day pass",
+        "price": "£12"
+      },
+      {
+        "type": "Family pass (2 adults + 3 kids)",
+        "price": "£30"
+      },
+      {
+        "type": "Under 12s",
+        "price": "Free"
+      }
+    ],
+    "ctas": [
+      {
+        "label": "Get early-bird tickets",
+        "href": "#tickets"
+      },
+      {
+        "label": "Volunteer at the festival",
+        "href": "#volunteer"
+      },
+      {
+        "label": "Apply for a stall",
+        "href": "#stalls"
+      }
+    ],
+    "image_prompts": [
+      "wide shot of an outdoor Malaysian food festival in a London park, summer, crowds, colourful tents",
+      "close-up of satay grilling with smoke, evening light",
+      "children flying handmade wau kites in a park",
+      "night market stalls under warm string lights"
+    ]
+  },
+  "optional_extras": {
+    "_note": "Not required. Use if they help your design.",
+    "testimonials": [
+      {
+        "quote": "I landed in Leeds knowing nobody. Within a week my buddy had shown me the halal butcher and the best mamak in town.",
+        "name": "Aina, 19",
+        "context": "First-year student, Leeds (fictional)"
+      },
+      {
+        "quote": "Festival Rantau is the one weekend a year my kids hear Bahasa all day. It feels like balik kampung.",
+        "name": "Ravi, 42",
+        "context": "Parent, Manchester (fictional)"
+      }
+    ],
+    "get_involved": [
+      {
+        "title": "Become a member",
+        "body": "Free. Event updates and access to the welfare helpline."
+      },
+      {
+        "title": "Volunteer",
+        "body": "Help at the festival, mentor a student or join the helpline rota."
+      },
+      {
+        "title": "Affiliate your association",
+        "body": "Campus or regional group? Join the network."
+      },
+      {
+        "title": "Partner with us",
+        "body": "Sponsor the festival or a community programme."
+      }
+    ]
+  },
+  "contact": {
+    "email": "hello@rantau-uk.example",
+    "festival_email": "festival@rantau-uk.example",
+    "helpline": "+44 20 0000 0000 (sample number)",
+    "address": "[Sample] 12 Example Street, London WC1A 0AA",
+    "social": {
+      "instagram": "@rantau_uk_demo",
+      "tiktok": "@rantau_uk_demo",
+      "facebook": "Rantau UK (demo)",
+      "linkedin": "rantau-uk-demo",
+      "_note": "Display these handles as text; link them to '#'."
+    }
+  },
+  "footer": {
+    "text": "© 2027 Rantau UK — a fictional organisation created for the WEB '26 hackathon. Demo content only."
+  },
+  "brand_suggestions": {
+    "_note": "Optional. You are free to create your own identity.",
+    "tone_of_voice": [
+      "warm",
+      "welcoming",
+      "proudly Malaysian",
+      "a little playful",
+      "never bureaucratic",
+      "English, with Malay words used naturally"
+    ],
+    "motifs": [
+      "songket and batik geometry",
+      "wau (kite)",
+      "bunga raya (hibiscus)",
+      "kampung house roofs",
+      "Jalur Gemilang colours used sparingly"
+    ],
+    "avoid": [
+      "official crests or the Jata Negara",
+      "government seals",
+      "the real BPN UK name or logo",
+      "stereotypes"
+    ],
+    "palette_ideas": {
+      "navy": "#0B1033",
+      "yellow": "#F5C400",
+      "red": "#B4182D",
+      "off_white": "#F5F6FA"
+    }
+  }
+}

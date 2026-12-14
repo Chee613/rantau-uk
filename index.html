@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Rantau UK — Far from home, close at heart · Festival Rantau 2027</title>
+  <meta name="description" content="Rantau UK connects Malaysians across Britain: 42 associations, 7 chapters, a welfare helpline and Festival Rantau 2027 in London. Demo site for a fictional organisation." />
+  <meta name="theme-color" content="#7a5468" />
+  <link rel="icon" href="/favicon.ico?v=3" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png?v=3" sizes="32x32" type="image/png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rantau UK — Far from home, close at heart." />
+  <meta property="og:description" content="Fly a wau from a Kelantan morning to a festival night in London. A demo site for a fictional Malaysian diaspora network." />
+  <meta property="og:url" content="https://rantau-uk-wau.vercel.app/" />
+  <meta property="og:image" content="https://rantau-uk-wau.vercel.app/img/og.jpg" />
+  <meta property="og:image:alt" content="The Rantau UK wau kite flying over a Kelantan paddy field at dawn" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://rantau-uk-wau.vercel.app/img/og.jpg" />
+  <link rel="canonical" href="https://rantau-uk-wau.vercel.app/" />
+  <link rel="preload" as="font" href="/fonts/bricolage.woff2" type="font/woff2" crossorigin />
+  <link rel="preload" as="image" href="/world/hero.webp" type="image/webp" media="(min-aspect-ratio: 82/100)" fetchpriority="high" />
+  <link rel="preload" as="image" href="/world/hero-m.webp" type="image/webp" media="(max-aspect-ratio: 82/100)" fetchpriority="high" />
+  <script>(function(){var h=document.documentElement,s=null;try{s=localStorage.getItem('rantau-motion')}catch(e){}var c=s?s==='calm':matchMedia('(prefers-reduced-motion: reduce)').matches;h.classList.add('js',c?'flat':'deep');if(c)h.classList.add('calm')})();</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav on-dark-ink" id="nav">
+    <a class="brand" href="#top" aria-label="Rantau UK, back to the top"><img class="for-dark" src="/img/nav-white.webp" alt="" width="198" height="52" /><img class="for-light" src="/img/nav-ink.webp" alt="" width="198" height="52" /></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#history">History</a>
+      <a href="#vision">Vision</a>
+      <a href="#committee">Committee</a>
+      <a href="#festival">Festival</a>
+      <a href="#join">Join</a>
+    </nav>
+    <a class="btn btn-sm nav-cta" href="#tickets">Get tickets</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="visually-hidden">Open menu</span></button>
+  </header>
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Mobile">
+      <a href="#about">About</a>
+      <a href="#history">History</a>
+      <a href="#vision">Vision</a>
+      <a href="#committee">Committee</a>
+      <a href="#festival">Festival</a>
+      <a href="#join">Join</a>
+      <a class="btn" href="#tickets">Get tickets</a>
+    </nav>
+  </div>
+
+  <!-- The world: a still of its first frame, then the live one on top (see src/world) -->
+  <div class="sky" aria-hidden="true">
+    <picture>
+      <source media="(max-aspect-ratio: 82/100)" srcset="/world/hero-m.webp" />
+      <img src="/world/hero.webp" alt="" width="1680" height="1050" fetchpriority="high" />
+    </picture>
+    <canvas id="world"></canvas>
+  </div>
+  <!-- film cuts: into the last photograph, from the wau's tail to the moon, and the letterbox -->
+  <div class="cuts" aria-hidden="true">
+    <img class="cut-photo" data-src="/world/cut.webp" alt="" width="1600" height="1000" decoding="async" />
+    <div class="cut-moon"><svg viewBox="-60 -44 120 120"><path d="M-40 -14C-34 14 -18 26 0 26C18 26 34 14 40 -14C41 22 24 46 0 46C-24 46 -41 22 -40 -14Z" /></svg></div>
+    <div class="cut-station"><img data-src="/film/station.webp" data-tall="/film/station-m.webp" alt="" width="1500" height="930" decoding="async" /></div>
+    <div class="cut-black"></div>
+    <div class="grain"></div>
+    <i class="bar"></i><i class="bar"></i>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <!-- 1. Kelantan, early morning -->
+    <section class="hero" id="top" data-ink="light" aria-labelledby="hero-title">
+      <div class="wrap hero-in">
+        <h1 id="hero-title"><span>Far from home, </span><span>close at heart.</span></h1>
+        <div class="hero-side">
+          <p>Rantau UK is a volunteer-run network that connects Malaysians living in Britain: students, families, professionals and the 42 community associations they belong to.</p>
+          <div class="row">
+            <a class="btn" href="#festival">Get Festival Rantau tickets</a>
+            <a class="btn btn-2" href="#join" data-form="member">Join Rantau UK — it's free</a>
+          </div>
+          <button class="txt" type="button" data-music>Play it with music</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Over the padi, the sea and the clouds -->
+    <section class="story" id="merantau" data-ink="dark" aria-label="What merantau means">
+      <p class="cue" data-at="mak-0.5:mak+0.22">When I was small, Mak held the string while I ran.</p>
+      <p class="cue" data-at="mak+0.34:leave0-0.1">She said a wau only flies because someone is holding on.</p>
+      <p class="cue" data-at="leave0+0.1:leave1-0.1">Then I left.</p>
+      <p class="cue" data-at="leave1+0.15:leave2+0.35">She never let go of her end.</p>
+      <div class="stick wrap">
+        <p class="say" data-say>To ‘merantau’ is to leave home to find your way in the world.</p>
+        <p class="say" data-say>‘Anak rantau’ are the people who do it — and in the UK, there are tens of thousands of us.</p>
+      </div>
+    </section>
+
+    <!-- The first winter -->
+    <section class="winter" id="winter" data-ink="light" aria-label="The first winter">
+      <p class="cue" data-at="white+0.5:street-0.02">My first winter.</p>
+      <div class="phone" data-at="street+0.06:snap-0.2">
+        <p class="ph-time">Leeds, 3:07 am</p>
+        <p class="ph-in"><b>Mak</b><span lang="ms">Dah makan?</span><small>Have you eaten?</small></p>
+        <p class="ph-dots" aria-hidden="true"><i></i><i></i><i></i></p>
+        <p class="ph-out"><span lang="ms">Dah.</span><small>Yes.</small></p>
+      </div>
+      <p class="cue" data-at="snap-0.14:snap+0.26">I told her I was fine.</p>
+      <p class="cue" data-at="ground+0.4:help-0.08">Then someone stopped.</p>
+      <p class="cue" data-at="help+0.06:help+0.66">“Your first winter is easier with a friend.” <small>Siti Hajar Kamal, Students &amp; Youth Director</small></p>
+    </section>
+
+    <!-- 3. Britain: forty-two kites -->
+    <section class="network" id="about" data-ink="dark" aria-labelledby="about-title">
+      <div class="stick">
+        <div class="wrap network-in">
+          <h2 id="about-title">Six students and an email list. Now 42&nbsp;associations.</h2>
+          <div class="network-side">
+            <p>One wau in the sky for every association. The seven nearest carry our regional chapters.</p>
+            <ul class="tags" role="list">
+              <li>London &amp; South East</li><li>Midlands</li><li>North West</li><li>Yorkshire &amp; North East</li><li>Scotland</li><li>Wales</li><li>South West</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sheet kunyit" data-ink="dark">
+      <div class="wrap who">
+        <div>
+          <p class="lead">We started as six students sharing news by email. Today we link campus societies and regional associations from Aberdeen to Plymouth, run a welfare helpline, match new arrivals with buddies, and throw the biggest Malaysian festival in Europe every summer.</p>
+          <p>Everything we do is run by volunteers, and everyone with a connection to Malaysia is welcome.</p>
+          <p class="names"><b>Malaysian Diaspora Network UK</b><br /><span lang="ms">Rangkaian Anak Rantau Malaysia UK</span><br />London, with chapters across the UK</p>
+        </div>
+        <dl class="facts">
+          <div><dt>1998</dt><dd>founded in London</dd></div>
+          <div><dt>42</dt><dd>affiliated associations</dd></div>
+          <div><dt>7</dt><dd>regional chapters</dd></div>
+          <div><dt>5,800+</dt><dd>registered members</dd></div>
+          <div><dt>100%</dt><dd>volunteer-run</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <!-- 4. History: photographs on the line -->
+    <section class="history" id="history" data-ink="dark" aria-labelledby="history-title">
+      <p class="cue cue-top" data-at="line0-0.22:line0+0.07">I wasn’t the first.</p>
+      <div class="stick">
+        <div class="wrap history-in">
+          <h2 id="history-title">From a mailing list to a nationwide network, in 28 years.</h2>
+          <ol class="years" role="list">
+            <li class="yr"><b>1998</b><h3>A kitchen table in Bloomsbury</h3><p>Six Malaysian postgraduate students start a mailing list to share news about Hari Raya prayers, cheap flights home and spare rooms. One of them suggests the name ‘Rantau’.</p><img src="/img/h1.webp" alt="Three glasses of frothy teh tarik on a table" width="800" height="600" loading="lazy" decoding="async" /></li>
+            <li class="yr"><b>2001</b><h3>The first Festival Rantau</h3><p>300 people squeeze into a borrowed church hall in north London for nasi lemak, a karaoke machine and a homemade wau display.</p><img src="/img/h2.webp" alt="A plate of nasi lemak with fried chicken, egg and sambal, next to a fresh coconut" width="800" height="600" loading="lazy" decoding="async" /></li>
+            <li class="yr"><b>2006</b><h3>From London to the whole UK</h3><p>Associations in Manchester, Birmingham and Glasgow join. Rantau becomes a network of associations rather than a single club.</p><img src="/img/h3.webp" alt="A tree-lined Manchester street strung with colourful bunting" width="800" height="600" loading="lazy" decoding="async" /></li>
+            <li class="yr"><b>2012</b><h3>The welfare desk opens</h3><p>After helping a student through a family emergency, volunteers set up a helpline and a small hardship fund. Both are still running today.</p><img src="/img/h4.webp" alt="A volunteer wearing a telephone headset at a helpline desk" width="800" height="600" loading="lazy" decoding="async" /></li>
+            <li class="yr"><b>2017</b><h3>Arrival Buddy scheme</h3><p>Every new Malaysian student who signs up is paired with someone who has already been through their first British winter.</p><img src="/img/h5.webp" alt="Travellers with luggage trolleys in an airport arrivals hall" width="800" height="600" loading="lazy" decoding="async" /></li>
+            <li class="yr"><b>2020</b><h3>Rantau@Home</h3><p>With the festival cancelled by the pandemic, the team moves everything online. 9,000 people watch the virtual Malam Rantau from their living rooms.</p><img src="/img/h6.webp" alt="A laptop on a table showing a video call" width="800" height="600" loading="lazy" decoding="async" /></li>
+            <li class="yr"><b>2023</b><h3>25 years and a bigger field</h3><p>For its 25th anniversary Festival Rantau moves outdoors to Riverside Fields and welcomes 6,000 visitors.</p><img src="/img/h7.webp" alt="Hundreds of colourful kites flying over a crowded festival field" width="800" height="600" loading="lazy" decoding="async" /></li>
+            <li class="yr"><b>2026</b><h3>42 associations and counting</h3><p>Rantau UK now links 42 associations in 7 regional chapters, and is building a new website to welcome the next generation of anak rantau.</p><img src="/img/h8.webp" alt="Families flying kites together in a wide park" width="800" height="600" loading="lazy" decoding="async" /></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Vision and mission: above the clouds -->
+    <section class="vision" id="vision" data-ink="dark" aria-labelledby="vision-title">
+      <div class="wrap vision-in">
+        <h2 id="vision-title" data-words>A Britain where every Malaysian feels at home, and every home has a little Malaysia in it.</h2>
+        <p class="mission">Our mission is to connect, support and celebrate Malaysians across the UK, so no one has to find their way alone.</p>
+      </div>
+      <p class="cue cue-top" data-at="spine-0.5:spine+0.5">Stitch by stitch, they put me back together.</p>
+      <div class="parts">
+        <div class="stick">
+          <ul class="wrap part-list" role="list">
+            <li><h3>Support</h3><p>Make sure no Malaysian in the UK faces a crisis alone.</p></li>
+            <li><h3>Celebrate</h3><p>Keep every festival, language and tradition of Malaysia alive here.</p></li>
+            <li><h3>Connect</h3><p>Link every campus society and regional association into one network.</p></li>
+            <li><h3>Give back</h3><p>Help members build careers and contribute in the UK and back home.</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap values">
+        <dl>
+          <div><dt lang="ms">Muhibbah</dt><dd>Goodwill across every race, faith and state.</dd></div>
+          <div><dt lang="ms">Gotong-royong</dt><dd>We get things done together, as volunteers.</dd></div>
+          <div><dt lang="ms">Hormat</dt><dd>Respect for each other and for our host country.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 6. Committee -->
+    <section class="sheet nila team" id="committee" data-ink="light" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="team-head">
+          <h2 id="team-title">The committee</h2>
+          <p>Elected by member associations at the 2025 AGM. Every role is unpaid. Term 2025–2027.</p>
+        </div>
+        <p class="team-quote">“Every one of us was new here once.” <small>Haris Iskandar, President</small></p>
+        <div hidden>
+        </div>
+        <ul class="team-grid" role="list">
+          <li><button class="member" type="button" aria-expanded="false">
+            <span class="m-pic"><img src="/img/p1.webp" alt="" width="560" height="700" loading="lazy" decoding="async" /><span class="m-back"><q>Every one of us was new here once.</q><span>Civil engineer, in the UK since 2009. Joined as an Arrival Buddy and never left.</span></span></span>
+            <span class="m-name">Haris Iskandar</span><span class="m-role">President</span><span class="m-route">Kuala Lumpur to London</span>
+          </button></li>
+          <li><button class="member" type="button" aria-expanded="false">
+            <span class="m-pic"><img src="/img/p2.webp" alt="" width="560" height="700" loading="lazy" decoding="async" /><span class="m-back"><q>Our kids should grow up knowing where their kuih comes from.</q><span>Pharmacist and mother of two. Built the Midlands family programme from scratch.</span></span></span>
+            <span class="m-name">Tan Mei Ling</span><span class="m-role">Vice President</span><span class="m-route">Ipoh to Birmingham</span>
+          </button></li>
+          <li><button class="member" type="button" aria-expanded="false">
+            <span class="m-pic"><img src="/img/p3.webp" alt="" width="560" height="700" loading="lazy" decoding="async" /><span class="m-back"><q>A network is only as strong as its group chat.</q><span>Solicitor who keeps 42 associations talking to each other.</span></span></span>
+            <span class="m-name">Kavitha Ramasamy</span><span class="m-role">Secretary-General</span><span class="m-route">Klang to Manchester</span>
+          </button></li>
+          <li><button class="member" type="button" aria-expanded="false">
+            <span class="m-pic"><img src="/img/p4.webp" alt="" width="560" height="700" loading="lazy" decoding="async" /><span class="m-back"><q>Every pound we raise goes back to the community.</q><span>Accountant and the man behind Scotland’s community iftars.</span></span></span>
+            <span class="m-name">Adam Zulkifli</span><span class="m-role">Treasurer</span><span class="m-route">Kota Bharu to Glasgow</span>
+          </button></li>
+          <li><button class="member" type="button" aria-expanded="false">
+            <span class="m-pic"><img src="/img/p5.webp" alt="" width="560" height="700" loading="lazy" decoding="async" /><span class="m-back"><q>Your first winter is easier with a friend.</q><span>PhD researcher who now runs the Arrival Buddy scheme she once signed up to.</span></span></span>
+            <span class="m-name">Siti Hajar Kamal</span><span class="m-role">Students &amp; Youth Director</span><span class="m-route">Johor Bahru to Leeds</span>
+          </button></li>
+          <li><button class="member" type="button" aria-expanded="false">
+            <span class="m-pic"><img src="/img/p6.webp" alt="" width="560" height="700" loading="lazy" decoding="async" /><span class="m-back"><q>Nobody should have to call home at 3am because they had no one here.</q><span>NHS nurse who organises the volunteer helpline rota.</span></span></span>
+            <span class="m-name">Daniel Wong Jun Hao</span><span class="m-role">Welfare Director</span><span class="m-route">Penang to Cardiff</span>
+          </button></li>
+          <li><button class="member" type="button" aria-expanded="false">
+            <span class="m-pic"><img src="/img/p7.webp" alt="" width="560" height="700" loading="lazy" decoding="async" /><span class="m-back"><q>If you can smell the satay from the station, we’ve done our job.</q><span>Event producer who has run Festival Rantau since 2021.</span></span></span>
+            <span class="m-name">Arvin Raj Selvam</span><span class="m-role">Festival Director</span><span class="m-route">Melaka to London</span>
+          </button></li>
+          <li><button class="member" type="button" aria-expanded="false">
+            <span class="m-pic"><img src="/img/p8.webp" alt="" width="560" height="700" loading="lazy" decoding="async" /><span class="m-back"><q>Malaysia doesn’t stop at the South China Sea.</q><span>Marketing manager from Sarawak who makes sure East Malaysia is always on the stage.</span></span></span>
+            <span class="m-name">Jessica Anak Linggi</span><span class="m-role">Partnerships &amp; Comms Director</span><span class="m-route">Kuching to Bristol</span>
+          </button></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="gap" aria-hidden="true" data-ink="light"></div>
+
+    <!-- 7. Festival night -->
+    <section class="fest" id="festival" data-ink="light" aria-labelledby="fest-title">
+      <div class="wrap fest-hero">
+        <h2 id="fest-title">Festival Rantau 2027</h2>
+        <p class="fest-tag">A taste of all 13 states, in one London field.</p>
+        <ul class="fest-meta" role="list">
+          <li>Sat 12 – Sun 13 June 2027</li>
+          <li>11:00–21:00 both days</li>
+          <li>Riverside Fields, London (fictional venue)</li>
+        </ul>
+        <div class="row">
+          <a class="btn" href="#tickets">Get early-bird tickets</a>
+          <button class="btn btn-2" type="button" id="ics-btn">Add to calendar</button>
+        </div>
+        <p class="countdown" role="timer" aria-label="Time until Festival Rantau 2027 opens"><span>Gates open in</span> <span><b data-cd="d">—</b> days</span> <span><b data-cd="h">—</b> hours</span> <span><b data-cd="m">—</b> minutes</span> <span><b data-cd="s">—</b> seconds</span></p>
+      </div>
+      <div class="wrap fest-about">
+        <p class="fest-desc">Festival Rantau is the biggest Malaysian festival in Europe. For two days a London field turns into a kampung: a street of food stalls from every state, performers flown in from home, a kids' zone, careers talks and a pasar malam that runs until the lights go down. Everyone is welcome, Malaysian or not.</p>
+        <p class="fest-last">The 27th edition, after <b>7,400</b> visitors in 2026, <b>58</b> food &amp; craft stalls, <b>31</b> performances and <b>120</b> volunteers.</p>
+      </div>
+      <div class="feast" id="feast">
+        <p class="cue" data-feast="0.8:1.02">That summer, I ate everything.</p>
+        <div class="stick">
+          <ul class="dishes" role="list">
+            <li class="dish"><img src="/film/kandar.webp" alt="Nasi kandar" width="900" height="900" loading="lazy" decoding="async" /></li>
+            <li class="dish"><img src="/film/laksa.webp" alt="Laksa Sarawak" width="900" height="900" loading="lazy" decoding="async" /></li>
+            <li class="dish"><img src="/film/satay.webp" alt="Satay Kajang" width="900" height="900" loading="lazy" decoding="async" /></li>
+            <li class="dish"><img src="/film/cendol.webp" alt="Cendol" width="900" height="900" loading="lazy" decoding="async" /></li>
+            <li class="dish"><img src="/film/roti.webp" alt="Roti canai" width="900" height="900" loading="lazy" decoding="async" /></li>
+            <li class="dish"><img src="/film/teh.webp" alt="Teh tarik" width="900" height="900" loading="lazy" decoding="async" /></li>
+          </ul>
+          <p class="dish-name" aria-hidden="true"></p>
+        </div>
+      </div>
+      <div class="wrap">
+        <ul class="stalls" role="list">
+          <li><img src="/img/f-satay.webp" alt="Chargrilled satay skewers with cucumber and onion" width="640" height="800" loading="lazy" decoding="async" /><div><h3>Jalan Makan</h3><p>60 stalls planned for 2027: nasi kandar, laksa Sarawak, satay Kajang, cendol and more.</p></div></li>
+          <li><img src="/img/f-stage.webp" alt="Dancers in traditional costume on a stage lit by green spotlights" width="640" height="800" loading="lazy" decoding="async" /><div><h3>Pentas Utama — Main Stage</h3><p>Dikir barat, sape music, Chinese orchestra, bharatanatyam and Malaysian bands.</p></div></li>
+          <li><img src="/img/f-kids.webp" alt="Hand-painted wau bulan kites hung up for sale" width="640" height="800" loading="lazy" decoding="async" /><div><h3>Kampung Kids</h3><p>Wau-making, congkak and batik painting for under-12s.</p></div></li>
+          <li><img src="/img/f-talks.webp" alt="An audience listening to a panel of speakers in a talks room" width="640" height="800" loading="lazy" decoding="async" /><div><h3>Rantau Talks</h3><p>Careers, homecoming and founder stories in the talks tent.</p></div></li>
+          <li><img src="/img/f-night.webp" alt="A pasar malam lane lined with stalls under bunting and evening lights" width="640" height="800" loading="lazy" decoding="async" /><div><h3>Pasar Malam</h3><p>From 18:00 the stalls light up for a night market under string lights.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="sheet merah plan" data-ink="light">
+      <div class="wrap plan-in">
+        <section class="programme" aria-labelledby="prog-title">
+          <h2 id="prog-title" class="h3">Programme</h2>
+          <div class="tabs" role="tablist" aria-label="Festival days">
+            <button role="tab" id="tab-sat" aria-controls="panel-sat" aria-selected="true">Saturday 12 June</button>
+            <button role="tab" id="tab-sun" aria-controls="panel-sun" aria-selected="false" tabindex="-1">Sunday 13 June</button>
+          </div>
+          <div class="tab-panel" id="panel-sat" role="tabpanel" aria-labelledby="tab-sat" tabindex="0"><ol class="timeline">
+            <li><time>11:00</time>Gates open and Jalan Makan starts serving</li>
+            <li><time>12:00</time>Opening ceremony with kompang and silat</li>
+            <li><time>14:00</time>Rantau Talks: building a career between two countries</li>
+            <li><time>16:00</time>Sape and dance from Sarawak and Sabah</li>
+            <li><time>18:00</time>Pasar Malam opens</li>
+            <li><time>20:00</time>Headline concert</li>
+          </ol></div>
+          <div class="tab-panel" id="panel-sun" role="tabpanel" aria-labelledby="tab-sun" tabindex="0" hidden><ol class="timeline">
+            <li><time>11:00</time>Gates open — family morning</li>
+            <li><time>12:30</time>Kampung Kids wau competition</li>
+            <li><time>14:00</time>Masak-masak: live cooking battle between chapters</li>
+            <li><time>16:00</time>Chinese orchestra and bharatanatyam</li>
+            <li><time>19:30</time>Closing lantern walk</li>
+          </ol></div>
+        </section>
+
+        <section class="tickets" id="tickets" aria-labelledby="tix-title">
+          <div class="ticket">
+            <h2 id="tix-title" class="h3">Tickets</h2>
+            <ul class="ticket-list" id="ticket-list" role="list">
+              <li data-ticket="early" data-price="8">
+                <div><span class="t-name">Early bird</span><span class="t-note">until 31 Mar 2027</span></div>
+                <span class="t-price">£8</span>
+                <div class="stepper"><button type="button" data-step="-1" aria-label="One fewer early bird ticket">−</button><output>0</output><button type="button" data-step="1" aria-label="One more early bird ticket">+</button></div>
+              </li>
+              <li data-ticket="standard" data-price="12">
+                <div><span class="t-name">Standard day pass</span></div>
+                <span class="t-price">£12</span>
+                <div class="stepper"><button type="button" data-step="-1" aria-label="One fewer standard day pass">−</button><output>0</output><button type="button" data-step="1" aria-label="One more standard day pass">+</button></div>
+              </li>
+              <li data-ticket="family" data-price="30">
+                <div><span class="t-name">Family pass</span><span class="t-note">2 adults + 3 kids</span></div>
+                <span class="t-price">£30</span>
+                <div class="stepper"><button type="button" data-step="-1" aria-label="One fewer family pass">−</button><output>0</output><button type="button" data-step="1" aria-label="One more family pass">+</button></div>
+              </li>
+              <li data-ticket="kids" data-price="0">
+                <div><span class="t-name">Under 12s</span></div>
+                <span class="t-price">Free</span>
+                <div class="stepper"><button type="button" data-step="-1" aria-label="One fewer under-12 ticket">−</button><output>0</output><button type="button" data-step="1" aria-label="One more under-12 ticket">+</button></div>
+              </li>
+            </ul>
+            <div class="ticket-total"><span>Total <b id="ticket-sum">£0</b></span><span class="visually-hidden" id="ticket-say" aria-live="polite"></span><button class="btn btn-ink" type="button" id="checkout-btn" disabled>Get tickets</button></div>
+          </div>
+          <p class="plan-more"><a href="#volunteer">Volunteer at the festival</a> <a href="#stalls" id="stalls">Apply for a stall</a></p>
+        </section>
+      </div>
+    </div>
+
+    <!-- The string home -->
+    <section class="home" id="home" data-ink="light" aria-label="The string home">
+      <p class="cue" data-at="works+0.02:works+0.36">9pm in London.</p>
+      <p class="cue" data-at="works+0.46:turnB+0.2">4am in Kelantan.</p>
+      <p class="cue" data-at="back1+0.5:back3-0.1">It only ever broke at my end.</p>
+      <p class="cue" data-at="back5-0.25:porch-0.15">She’s already up.</p>
+      <div class="phone phone-home" data-at="porch+0.06:door+0.36">
+        <p class="ph-time">Kelantan, 4:02 am</p>
+        <p class="ph-in"><b>Mak</b><span lang="ms">Dah makan?</span><small>Have you eaten?</small></p>
+        <p class="ph-dots" aria-hidden="true"><i></i><i></i><i></i></p>
+        <p class="ph-out"><img src="/film/satay.webp" alt="A photo of a plate of satay" width="900" height="900" loading="lazy" decoding="async" /><span lang="ms">Dah, Mak.</span><small>Yes, Mum.</small></p>
+      </div>
+      <p class="cue" data-at="door+0.42:wide-0.3">This time, it was true.</p>
+      <p class="home-line" data-at="wide-0.25:wide+0.56">Far from home, <span>close at heart.</span></p>
+    </section>
+
+    <!-- 8. Get involved: the station -->
+    <section class="join" id="join" data-ink="light" aria-labelledby="join-title">
+      <p class="cue" data-join="-0.3:0.16">Somewhere tonight, someone is arriving alone.</p>
+      <p class="cue" data-join="0.26:0.62">Now you hold the string.</p>
+      <div class="wrap">
+        <h2 id="join-title">No one has to find their way alone.</h2>
+        <button class="btn join-fly" type="button" data-fly hidden>Take the string and fly</button>
+        <ul class="ways" role="list">
+          <li><button type="button" class="way" data-form="member"><span class="way-t">Become a member</span><span class="way-d">Free. Event updates and access to the welfare helpline.</span><span class="way-go">Join free</span></button></li>
+          <li id="volunteer"><button type="button" class="way" data-form="volunteer"><span class="way-t">Volunteer</span><span class="way-d">Help at the festival, mentor a student or join the helpline rota.</span><span class="way-go">Volunteer</span></button></li>
+          <li><button type="button" class="way" data-form="affiliate"><span class="way-t">Affiliate your association</span><span class="way-d">Campus or regional group? Join the network.</span><span class="way-go">Affiliate</span></button></li>
+          <li><button type="button" class="way" data-form="partner"><span class="way-t">Partner with us</span><span class="way-d">Sponsor the festival or a community programme.</span><span class="way-go">Partner</span></button></li>
+        </ul>
+        <div class="voices">
+          <figure><blockquote>“I landed in Leeds knowing nobody. Within a week my buddy had shown me the halal butcher and the best mamak in town.”</blockquote><figcaption>Aina, 19. First-year student, Leeds (fictional)</figcaption></figure>
+          <figure><blockquote>“Festival Rantau is the one weekend a year my kids hear Bahasa all day. It feels like balik kampung.”</blockquote><figcaption>Ravi, 42. Parent, Manchester (fictional)</figcaption></figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" id="contact" data-ink="light">
+    <div class="wrap">
+      <p class="foot-big" lang="ms">Jumpa di sana.</p>
+      <p class="foot-sub">See you on the field.</p>
+      <div class="foot-cols">
+        <ul role="list">
+          <li><a href="mailto:hello@rantau-uk.example">hello@rantau-uk.example</a></li>
+          <li><a href="mailto:festival@rantau-uk.example">festival@rantau-uk.example</a></li>
+          <li>Helpline: +44 20 0000 0000 (sample number)</li>
+          <li>[Sample] 12 Example Street, London WC1A 0AA</li>
+        </ul>
+        <ul role="list" class="socials">
+          <li><a href="#" aria-label="Instagram: @rantau_uk_demo" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077" /></svg><span>@rantau_uk_demo</span></a></li>
+          <li><a href="#" aria-label="TikTok: @rantau_uk_demo" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" /></svg><span>@rantau_uk_demo</span></a></li>
+          <li><a href="#" aria-label="Facebook: Rantau UK (demo)" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" /></svg><span>Rantau UK (demo)</span></a></li>
+          <li><a href="#" aria-label="LinkedIn: rantau-uk-demo" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" /></svg><span>rantau-uk-demo</span></a></li>
+        </ul>
+        <div class="foot-fly"><button class="btn" type="button" data-fly hidden>Fly the wau yourself</button></div>
+      </div>
+      <div class="foot-base">
+        <p>© 2027 Rantau UK — a fictional organisation created for the WEB '26 hackathon. Demo content only.</p>
+        <a href="#top">Back to Kelantan</a>
+        <details class="credits">
+          <summary>Photo credits</summary>
+          <p>Photographs from Wikimedia Commons, some cropped or recoloured. The kite in the 3D world is built from a photograph of a real wau bulan. Skies and surfaces in the 3D world are photographs from Poly Haven (CC0). The people and food stalls in the 3D world are AI-generated pictures of fictional people, and so are the films and photographs of the paddy field, Mak’s house and the festival at night (made with Google Flow). The crickets, birds and festival crowd you hear with the music are those films’ own soundtracks. Committee portraits are AI-generated pictures of fictional people, redrawn as prints.</p>
+          <ul>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Teh_Tarik_at_the_Iskandar_Curry_House_at_One_Riverside_(DSCF0286).jpg" rel="noopener" target="_blank">Teh Tarik at the Iskandar Curry House at One Riverside</a>, Yu Chu Chin, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener" target="_blank">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Nasi_lemak_joh.jpg" rel="noopener" target="_blank">Nasi lemak joh</a>, مانفی, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener" target="_blank">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Canal_Street_Manchester_City_Centre_-_50140144933.jpg" rel="noopener" target="_blank">Canal Street Manchester City Centre</a>, citysuitesimages, <a href="https://creativecommons.org/licenses/by/2.0" rel="license noopener" target="_blank">CC BY 2.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Telephone_Headset.jpg" rel="noopener" target="_blank">Telephone Headset</a>, Panelxf, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="license noopener" target="_blank">CC0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:MeetMe_Heathrow_T4.jpg" rel="noopener" target="_blank">MeetMe Heathrow T4</a>, GBR7051, <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="license noopener" target="_blank">Public domain</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Video_Conference_Using_Laptop.jpg" rel="noopener" target="_blank">Video Conference Using Laptop</a>, Project Kei, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener" target="_blank">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Washington_State_International_Kite_Festival_2008.jpg" rel="noopener" target="_blank">Washington State International Kite Festival 2008</a>, Katrina Br*?#*!@nd, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="license noopener" target="_blank">CC BY-SA 2.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Kite_flying_in_Osaka_Castle_Park.jpg" rel="noopener" target="_blank">Kite flying in Osaka Castle Park</a>, Tokumeigakarinoaoshima, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener" target="_blank">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Satay_Senibong.jpg" rel="noopener" target="_blank">Satay Senibong</a>, Emrank, <a href="https://creativecommons.org/licenses/by/2.0" rel="license noopener" target="_blank">CC BY 2.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:The_Chinese_Dancers.jpg" rel="noopener" target="_blank">The Chinese Dancers</a>, Keithtanwy, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener" target="_blank">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Wau_di_Pesta_Flora_Kelantan_2023.jpg" rel="noopener" target="_blank">Wau di Pesta Flora Kelantan 2023</a>, Taufik, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener" target="_blank">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Panel_discussion_From_Online_Safety_Laws_to_Movement_Lessons_Wikimania_2026_01.jpeg" rel="noopener" target="_blank">Panel discussion From Online Safety Laws to Movement Lessons Wikimania 2026 01</a>, AlphaLemur, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener" target="_blank">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Pasar_Malam_Alun-alun_Ngawi.jpg" rel="noopener" target="_blank">Pasar Malam Alun-alun Ngawi</a>, YT Arty, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener" target="_blank">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Wau_bulan_Pasir_Gudang.JPG" rel="noopener" target="_blank">Wau bulan Pasir Gudang</a>, D.W. Fisher-Freberg, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="license noopener" target="_blank">CC BY-SA 3.0</a></li>
+          
+            <li><a href="https://commons.wikimedia.org/wiki/File:Snowing_in_Bessborough_Street,_Pimlico_-_geograph.org.uk_-_2792436.jpg" rel="noopener" target="_blank">Snowing in Bessborough Street, Pimlico - geograph.org.uk - 2792436</a>, PAUL FARMER, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="license noopener" target="_blank">CC BY-SA 2.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Suitcase_in_train_station_(Unsplash).jpg" rel="noopener" target="_blank">Suitcase in train station (Unsplash)</a>, Israel Sundseth kappuru, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="license noopener" target="_blank">CC0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:LaksaSarawak.jpg" rel="noopener" target="_blank">LaksaSarawak</a>, Hardysonarthy, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener" target="_blank">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Nasi_Kandar_Kayu.jpg" rel="noopener" target="_blank">Nasi Kandar Kayu</a>, Dannyjafni, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener" target="_blank">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Akaka_Cendol_Melaka.jpg" rel="noopener" target="_blank">Akaka Cendol Melaka</a>, Dd993f2, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener" target="_blank">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Roti_canai.jpeg" rel="noopener" target="_blank">Roti canai</a>, Misaochan, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="license noopener" target="_blank">CC BY-SA 3.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Teh_tarik_man_pulling_tea.jpg" rel="noopener" target="_blank">Teh tarik man pulling tea</a>, Cheng from Austin, US, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="license noopener" target="_blank">CC BY-SA 2.0</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </footer>
+
+  <p class="demo-badge">Demo content — fictional organisation</p>
+  <button class="skip-film" type="button">Skip the story</button>
+  <button class="calm-btn" type="button" aria-pressed="false" aria-label="Calm mode" title="Calm mode: turn off the 3D and motion">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5h10.5a2.5 2.5 0 1 0-2.5-2.5" /><path d="M3 12.5h14.5a2.5 2.5 0 1 1-2.5 2.5" /><path d="M3 16.5h6" /><path class="slash" d="M4 4l16 16" /></svg>
+  </button>
+  <button class="sound" type="button" aria-pressed="false" aria-label="Music" title="Turn music on" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" /><path class="on" d="M15.5 8.8a4.6 4.6 0 0 1 0 6.4M18 6.2a8.2 8.2 0 0 1 0 11.6" /><path class="off" d="M16 9.5l5 5M21 9.5l-5 5" /></svg>
+  </button>
+
+  <!-- Flying the wau yourself -->
+  <div class="fly" id="fly" hidden role="dialog" aria-modal="true" aria-label="Fly the wau">
+    <p class="fly-count"><b>0</b> of 13 states</p>
+    <button class="btn btn-2 btn-sm fly-exit" type="button">Stop flying</button>
+    <p class="fly-state" aria-live="polite"></p>
+    <p class="fly-help">Steer with your mouse, finger or arrow keys. Fly through a lantern ring from each of the 13 states and bring them to the festival.</p>
+    <div class="fly-end" hidden>
+      <h2 tabindex="-1"></h2>
+      <p></p>
+      <div class="row"><a class="btn" href="#tickets" data-fly-close>Get tickets</a><button class="btn btn-2" type="button" data-fly>Fly again</button><button class="txt" type="button" data-fly-close>Back to the site</button></div>
+    </div>
+  </div>
+
+  <dialog class="dialog" id="form-dialog" aria-labelledby="dialog-title">
+    <form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="Close" title="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button></form>
+    <div class="dialog-body" id="dialog-body"></div>
+  </dialog>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
